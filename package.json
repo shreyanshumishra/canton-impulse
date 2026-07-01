@@ -1,0 +1,24 @@
+{
+  "name": "cantor8-canton-lab",
+  "version": "1.0.0",
+  "description": "Canton Low-Level Lab — touching the ledger via Admin/Ledger APIs",
+  "type": "module",
+  "scripts": {
+    "flow": "tsx src/flow.ts",
+    "allocate": "tsx src/allocate-party.ts",
+    "preapproval": "tsx src/setup-preapproval.ts",
+    "acs": "tsx src/check-acs.ts",
+    "accept": "tsx src/accept-transfer.ts",
+    "transfer": "tsx src/make-transfer.ts",
+    "external": "tsx src/external-party.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@noble/ed25519": "^2.1.0"
+  }
+}

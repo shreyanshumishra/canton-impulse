@@ -1,5 +1,5 @@
 {
-  "name": "cantor8-canton-lab",
+  "name": "canton-impulse",
   "version": "1.0.0",
   "description": "Canton Low-Level Lab — touching the ledger via Admin/Ledger APIs",
   "type": "module",

@@ -32,5 +32,4 @@ Confirmed by running the full TypeScript implementation against DevNet.
 - Working endpoint: `POST {ADMIN_BASE}/v0/scan-proxy/registry/transfer-instruction/v1/{cid}/choice-contexts/accept`
 - Returns `choiceContextData` (→ `extraArgs.context`) and `disclosedContracts` (4 contracts).
 
-## Party IDs used during testing
-- (insert your allocated party IDs here)
+
